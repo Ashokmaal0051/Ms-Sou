@@ -1,0 +1,219 @@
+/* Custom Styles for M/s. Sou Construction Company */
+
+/* Fonts */
+body {
+    font-family: 'Arial', sans-serif;
+}
+
+/* Corporate Colors */
+.bg-primary {
+    background-color: #007bff !important; /* Blue */
+}
+
+.bg-warning {
+    background-color: #ffc107 !important; /* Orange */
+}
+
+.text-primary {
+    color: #007bff !important;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    /* background: rgba(0, 0, 0, 0.5); */
+    z-index: 1;
+    
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero #heroCarousel {
+    width: 100%;
+    height: 100vh;
+    margin-top: 50px;
+}
+
+.hero .carousel-inner {
+    height: 100%;
+}
+
+.hero .carousel-item {
+    height: 100%;
+}
+
+.hero .carousel-item img {
+    height: 100%;
+}
+
+.hero .carousel-caption {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+}
+
+
+/* Cards */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-size: cover;
+}
+.card-img-top {
+    height: 50vh;
+    object-fit: cover;  
+}
+
+/* Buttons */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* Navbar */
+.navbar {
+    transition: background-color 0.3s ease;
+}
+
+/* Footer */
+footer {
+    margin-top: auto;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 60vh;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .card {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero {
+        min-height: 50vh;
+    }
+
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+
+    .btn {
+        font-size: 0.9rem;
+        padding: 0.5rem 1rem;
+    }
+}
+
+@media (max-width: 320px) {
+    .navbar-brand {
+        font-size: 1rem;
+    }
+    .hero #heroCarousel {
+    width: 100%;
+    height: 70vh;
+    margin-top: 50px;
+}
+    .hero h1 {
+        font-size: 1.2rem;
+    }
+
+    .hero p {
+        font-size: 0.8rem;
+    }
+
+    .card-img-top {
+        height: 150px;
+    }
+
+    .btn {
+        font-size: 0.8rem;
+        padding: 0.4rem 0.8rem;
+    }
+
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .fixed-call-btn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 1000;
+        border-radius: 50%;
+        width: 60px;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 1s ease-out;
+}
+
+/* Apply fade-in to sections */
+section {
+    animation: fadeIn 10s ease-out;
+}
+
+}
